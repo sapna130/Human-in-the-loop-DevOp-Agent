@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+PyGithub
+pandas
+reportlab
+# pip install -r requirements.txt
+#streamlit run app.py
+#python -m venv venv
+#api key = AQ.Ab8RN6KWe5M-UFne3jt9q6n4R68azziMLwc4DeXxJBeQYBI7mw
